@@ -1,0 +1,12 @@
+# Ignore virtual environment
+venv/
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore data files (you can upload small samples if needed)
+data/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
